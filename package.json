@@ -27,5 +27,8 @@
   "homepage": "https://portfolio-boaz.vercel.app/",
   "devDependencies": {
     "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
