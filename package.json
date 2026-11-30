@@ -1,0 +1,31 @@
+{
+  "name": "it-portfolio",
+  "version": "1.0.0",
+  "description": "Boaz Jay Plasabas - AI-First Full-Stack Developer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --minify",
+    "dev": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+    "watch": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "full-stack",
+    "html",
+    "css",
+    "javascript",
+    "tailwind",
+    "responsive"
+  ],
+  "author": "Boaz Jay Plasabas",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfolio.git"
+  },
+  "homepage": "https://portfolio-boaz.vercel.app/",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
